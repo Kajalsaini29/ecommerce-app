@@ -3,6 +3,7 @@ import "./globals.css";
 import { CartProvider } from "../context/CartContext";
 import { FiltersProvider } from "../context/FilterContext";
 import Header from "../components/Header";
+import Footer from "@/components/Footer";
 
 export const metadata = {
   title: "ShoppingNow.com",
@@ -17,6 +18,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <Header />
             {children}
           </FiltersProvider>
+          <Footer />
         </CartProvider>
       </body>
     </html>

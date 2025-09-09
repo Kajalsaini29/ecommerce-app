@@ -29,7 +29,7 @@ export default function Header() {
     }, []);
 
     return (
-        <header className="w-full border-b bg-white/90 backdrop-blur sticky top-0 z-40">
+        <header className="w-full border-b text-white bg-slate-900 backdrop-blur sticky top-0 z-40">
             <div className="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between gap-4">
                 <Link href="/" className="text-xl font-semibold">
                     ShoppingNow
@@ -53,7 +53,7 @@ export default function Header() {
                     onChange={(e) =>
                         setFilters({ ...filters, category: e.target.value || undefined })
                     }
-                    className="border rounded px-2 py-1 text-sm"
+                    className="border rounded px-2 py-1 text-sm text-black"
                 >
                     <option value="">All Categories</option>
                     {categories.map((c) => (
@@ -66,7 +66,7 @@ export default function Header() {
                 {/* Cart */}
                 <nav className="flex items-center gap-4 relative">
                     <Link href="/cart" className="relative flex items-center">
-                        <FaShoppingCart className="h-6 w-6 text-gray-700" />
+                        <FaShoppingCart className="h-6 w-6 text-white" />
                         <span className="ml-1 hidden md:inline">Cart</span>
                         {count > 0 && (
                             <span className="absolute -top-2 -right-2 bg-red-500 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">

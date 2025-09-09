@@ -10,7 +10,7 @@ export default function ProductCard({ product }: { product: Product }) {
   const { addToCart } = useCart();
 
   return (
-    <article className="bg-white shadow-sm rounded-lg overflow-hidden flex flex-col hover:scale-105 hover:shadow-lg">
+    <article className="bg-white shadow-sm rounded-lg overflow-hidden flex flex-col ">
       <Link href={`/product/${product.id}`} className="flex-1 p-4 flex items-center justify-center ">
         <Image
           src={product.image}

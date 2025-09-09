@@ -8,11 +8,11 @@ export default function CartPage() {
     const { items, updateQty, removeFromCart, clearCart } = useCart();
 
     if (items.length === 0)
-        return <div className="bg-white p-6 rounded">Your cart is empty.</div>;
+        return <div className="bg-white p-6 rounded">ShopingNow cart is empty.</div>;
 
     return (
         <div className="bg-white p-6 rounded">
-            <h2 className="text-xl font-semibold mb-4">Your Cart</h2>
+            <h2 className="text-xl font-semibold mb-4">ShopingNow</h2>
             <div className="space-y-4">
                 {items.map((it) => (
                     <div key={it.id} className="flex items-center gap-4">
